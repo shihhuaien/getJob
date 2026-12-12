@@ -25,7 +25,7 @@ const geistMono = Geist_Mono({
   preload: false,
 });
 
-const SITE_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://offery.thdg.site";
+const SITE_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://offery.thdg.online";
 
 export async function generateMetadata({
   params,

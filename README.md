@@ -2,7 +2,7 @@
 
 A full-stack SaaS that helps job seekers track applications, tailor resumes with AI, generate cover letters, and simulate interviews. Built as a production system with real subscription billing and a companion Chrome extension.
 
-**Live:** [offery.thdg.site](https://offery.thdg.site)
+**Live:** [offery.thdg.online](https://offery.thdg.online)
 
 ---
 

@@ -17,7 +17,7 @@ import { routing } from "@/i18n/routing";
 import type { ArticleLocale } from "@/lib/blog/types";
 
 const SITE_URL =
-  process.env.NEXT_PUBLIC_APP_URL ?? "https://offery.thdg.site";
+  process.env.NEXT_PUBLIC_APP_URL ?? "https://offery.thdg.online";
 
 interface PageProps {
   params: Promise<{ locale: string; slug: string }>;

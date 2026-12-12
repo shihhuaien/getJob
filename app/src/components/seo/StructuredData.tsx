@@ -4,7 +4,7 @@ import { FAQ_KEYS } from "@/components/landing/faqKeys";
 
 type Locale = (typeof routing.locales)[number];
 
-const SITE_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://offery.thdg.site";
+const SITE_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://offery.thdg.online";
 
 type Props = {
   locale: Locale;

@@ -1,7 +1,7 @@
 # Offery SEO 文件
 
 > 版本：v2.0（2026-05-06）
-> 主網域：`https://offery.thdg.site`，預設語系 `zh-TW`、次要語系 `en`
+> 主網域：`https://offery.thdg.online`，預設語系 `zh-TW`、次要語系 `en`
 
 ---
 
@@ -29,11 +29,11 @@ SEO 自然排名由三件事共同決定，缺一塊就會出現瓶頸：
 
 | Key | 值 | 用途 | 是否必填 |
 |---|---|---|---|
-| `NEXT_PUBLIC_APP_URL` | `https://offery.thdg.site` | canonical / sitemap / robots / OG 連結 | ✅ 必填 |
+| `NEXT_PUBLIC_APP_URL` | `https://offery.thdg.online` | canonical / sitemap / robots / OG 連結 | ✅ 必填 |
 | `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | GSC 提供的 token | Google Search Console 擁有權驗證 | 條件必填 |
 | `NEXT_PUBLIC_GA_ID` | `G-XXXXXX` | Google Analytics 4 評估 ID | 選填 |
 
-> 程式碼 fallback 都已對齊 `https://offery.thdg.site`，環境變數遺漏時不會輸出錯誤連結，但仍應以環境變數為準。
+> 程式碼 fallback 都已對齊 `https://offery.thdg.online`，環境變數遺漏時不會輸出錯誤連結，但仍應以環境變數為準。
 
 ### 2.2 Metadata API（`src/app/[locale]/layout.tsx`）
 
@@ -274,13 +274,13 @@ Blog 文章頁可考慮加入 `Article` schema（見第六節待辦）。
 1. git push origin main → Vercel 自動觸發部署（約 1–3 分鐘）
 
 2. 確認 Vercel Production 環境變數：
-   ├─ NEXT_PUBLIC_APP_URL = https://offery.thdg.site  ← 必填
+   ├─ NEXT_PUBLIC_APP_URL = https://offery.thdg.online  ← 必填
    ├─ NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION = (待 GSC 取得)
    └─ NEXT_PUBLIC_GA_ID = (待 GA4 建立)
 
 3. 部署完成後驗證：
-   ├─ 造訪 https://offery.thdg.site/robots.txt       → 確認 disallow 列表
-   ├─ 造訪 https://offery.thdg.site/sitemap.xml      → 確認所有頁面 + hreflang
+   ├─ 造訪 https://offery.thdg.online/robots.txt       → 確認 disallow 列表
+   ├─ 造訪 https://offery.thdg.online/sitemap.xml      → 確認所有頁面 + hreflang
    ├─ View source 落地頁 → 確認 4 組 <script type="application/ld+json">
    ├─ Rich Results Test：https://search.google.com/test/rich-results
    └─ PageSpeed Insights：https://pagespeed.web.dev/
@@ -290,7 +290,7 @@ Blog 文章頁可考慮加入 `Article` schema（見第六節待辦）。
 
 ```
 1. 進入 https://search.google.com/search-console
-2. 「新增資源」→「網址前置字元」→ 輸入 https://offery.thdg.site
+2. 「新增資源」→「網址前置字元」→ 輸入 https://offery.thdg.online
 
 3. 驗證方式：「HTML 標記」
    └─ 複製 content="..." 的 token
@@ -302,9 +302,9 @@ Blog 文章頁可考慮加入 `Article` schema（見第六節待辦）。
 6. GSC「索引 → Sitemap」→ 輸入 sitemap.xml → 提交
 
 7. GSC 網址檢查 → Request Indexing：
-   ├─ https://offery.thdg.site/
-   ├─ https://offery.thdg.site/en
-   ├─ https://offery.thdg.site/blog
+   ├─ https://offery.thdg.online/
+   ├─ https://offery.thdg.online/en
+   ├─ https://offery.thdg.online/blog
    └─ 每篇 blog 文章 URL
 ```
 
@@ -323,7 +323,7 @@ Blog 文章頁可考慮加入 `Article` schema（見第六節待辦）。
 |---|---|
 | **部署當天** | Rich Results Test、PageSpeed Lab 分數、GSC 驗證 + Sitemap 提交 |
 | **每週** | GSC「索引 → 網頁」確認收錄數量、Vercel Analytics 來源分析 |
-| **第 3–7 天** | 搜尋 `site:offery.thdg.site` 確認首頁已索引 |
+| **第 3–7 天** | 搜尋 `site:offery.thdg.online` 確認首頁已索引 |
 | **第 7 天起** | GSC「成效」開始有曝光資料 |
 | **第 4 週** | CrUX 真實 Core Web Vitals 數據出現，以此為優化基準 |
 | **第 4–8 週** | 品牌字「Offery」應穩定排名前段 |
@@ -349,7 +349,7 @@ Blog 文章頁可考慮加入 `Article` schema（見第六節待辦）。
 
 ### 🔴 上線前必做
 
-- [ ] Vercel Production 設定 `NEXT_PUBLIC_APP_URL=https://offery.thdg.site`
+- [ ] Vercel Production 設定 `NEXT_PUBLIC_APP_URL=https://offery.thdg.online`
 - [ ] 部署後造訪 `/robots.txt` 確認 disallow 列表正確
 - [ ] 部署後造訪 `/sitemap.xml` 確認所有頁面（含 blog）都有 + hreflang 正確
 - [ ] Rich Results Test 確認 4 組 schema 都被辨識

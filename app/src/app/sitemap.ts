@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 import { listAllSlugs, listArticles } from "@/lib/blog/articles";
 
-const SITE_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://offery.thdg.site";
+const SITE_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://offery.thdg.online";
 
 const publicRoutes = [
   { path: "/", priority: 1.0, changeFrequency: "weekly" as const },
