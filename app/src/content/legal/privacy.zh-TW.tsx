@@ -81,10 +81,10 @@ export default function PrivacyZhTW() {
       <p className="mt-3 text-base leading-7 text-text-light">
         若你對個人資料處理有任何疑問、申訴或權利行使需求，請來信{" "}
         <a
-          href="mailto:timshih@thdg.site"
+          href="mailto:huaienshih@gmail.com"
           className="font-medium text-brand-600 hover:underline"
         >
-          timshih@thdg.site
+          huaienshih@gmail.com
         </a>
         。我們將於 30 日內回覆。
       </p>

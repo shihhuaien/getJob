@@ -75,10 +75,10 @@ export default function TermsEn() {
       <p className="mt-3 text-base leading-7 text-text-light">
         For questions about these Terms, email us at{" "}
         <a
-          href="mailto:timshih@thdg.site"
+          href="mailto:huaienshih@gmail.com"
           className="font-medium text-brand-600 hover:underline"
         >
-          timshih@thdg.site
+          huaienshih@gmail.com
         </a>
         .
       </p>

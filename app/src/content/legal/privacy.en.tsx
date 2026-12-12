@@ -78,10 +78,10 @@ export default function PrivacyEn() {
       <p className="mt-3 text-base leading-7 text-text-light">
         For privacy questions, complaints, or to exercise your rights, email us at{" "}
         <a
-          href="mailto:timshih@thdg.site"
+          href="mailto:huaienshih@gmail.com"
           className="font-medium text-brand-600 hover:underline"
         >
-          timshih@thdg.site
+          huaienshih@gmail.com
         </a>
         . We aim to respond within 30 days.
       </p>
